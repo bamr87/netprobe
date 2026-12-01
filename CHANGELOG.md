@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented in this file. It is written by [release-please](https://github.com/googleapis/release-please) from the Conventional Commit PR titles, and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Do not edit it by hand.
 
+## [0.2.1](https://github.com/bamr87/netprobe/compare/v0.2.0...v0.2.1) (2026-12-01)
+
+
+### Documentation
+
+* **prd:** add planned FR7-FR9 and NETP-009..011 (HTTP probe, ping, --timeout) ([b9bfa8b](https://github.com/bamr87/netprobe/commit/b9bfa8b86d0bbcb9ded966f76bf6708d1b9e5153))
+* **prd:** add planned FR7-FR9 and NETP-009..011 (HTTP probe, ping, --timeout) ([7a762f9](https://github.com/bamr87/netprobe/commit/7a762f97d700436bdd86740db3ebde300168260d))
+
 ## [0.2.0](https://github.com/bamr87/netprobe/compare/v0.1.0...v0.2.0) (2026-11-18)
 
 
