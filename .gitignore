@@ -14,3 +14,4 @@ pr-result.txt
 # language
 /netprobe
 /dist/
+__debug_bin*
