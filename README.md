@@ -47,7 +47,7 @@ Today the binary does one thing: a TCP connect probe (NETP-001) against a single
 ./netprobe --version         # prints "netprobe <version>", exit 0
 ```
 
-Flags go before the address. IPv6 literals need brackets: `./netprobe '[::1]:22'`. "closed" covers every dial failure, including a refused connection, a timeout and a name that does not resolve; the error text says which. A target that is not a `host:port` is never reported as "closed": it is a usage error, so a script can tell a mistake in the call from a closed port.
+Flags go before the address. IPv6 literals need brackets: `./netprobe '[::1]:22'`. The port can be a number or a service name the resolver knows (`./netprobe example.com:https`). "closed" covers every dial failure, including a refused connection, a timeout and a name that does not resolve; the error text says which. A target with no `host:port` shape (no port, no host, too many colons) is a usage error, not "closed", so a script can tell a mistake in the call from a closed port. Known gap ([#20](https://github.com/bamr87/netprobe/issues/20)): an out-of-range port (`host:99999`), port 0 and a host containing whitespace still pass that check and report "closed" with exit 1.
 
 | Exit code | Meaning |
 | --- | --- |
