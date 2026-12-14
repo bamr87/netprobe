@@ -26,7 +26,9 @@ go vet ./... && go test ./... && go build ./...   # the gate CI's build job runs
 - `release-please-config.json`, `.release-please-manifest.json` — release-please's config and the current version; release-please owns the manifest, `CHANGELOG.md` and any line in `main.go` marked `x-release-please-version`
 - `.claude/agents/builder.md` — the role the evolve lane runs as
 - `.vscode/` — editor tasks (the CI gate, tests, build) and Delve debug entries for the CLI; they call the same commands as the Quick start
-- everything else — the go, networking skeleton
+- `main.go` — the CLI: `run` parses the arguments and returns the exit code, `checkAddr` rejects a malformed target as a usage error, `Probe` does the TCP connect; `main_test.go` drives `run` end to end against loopback listeners (no external network)
+- `tools/unwrap-prose.py` — vendored from the hub, run by `.github/workflows/markdown-oneline.yml` to keep markdown at one paragraph per line; fix locally with `python3 tools/unwrap-prose.py --write`
+- `_data/ai.yml` — the model for this repo's AI lanes (empty = fleet default)
 
 ## Conventions
 
